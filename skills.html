@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills - Naman Rai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold text-white">Naman<span class="accent-color">Rai</span></a>
+      <div class="hidden md:flex space-x-8 items-center">
+        <a href="about.html" class="text-gray-300 hover:accent-color transition-colors">About</a>
+        <a href="skills.html" class="accent-color font-semibold">Skills</a>
+        <a href="projects.html" class="text-gray-300 hover:accent-color transition-colors">Projects</a>
+        <a href="projects.html#contact" class="text-gray-300 hover:accent-color transition-colors">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-24">
+    <section class="py-20 md:py-32 bg-gray-900">
+      <div class="container mx-auto px-6">
+        <h2 class="section-heading">My <span>Skills</span></h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+          <div class="glass-effect p-6 rounded-xl text-center hover:bg-gray-700/70 transition-all duration-300 transform hover:-translate-y-2">
+            <i data-lucide="code" class="mx-auto h-12 w-12 accent-color mb-4"></i>
+            <h3 class="text-xl font-semibold text-white">C</h3>
+          </div>
+          <div class="glass-effect p-6 rounded-xl text-center hover:bg-gray-700/70">
+            <i data-lucide="code-2" class="mx-auto h-12 w-12 accent-color mb-4"></i>
+            <h3 class="text-xl font-semibold text-white">C++</h3>
+          </div>
+          <div class="glass-effect p-6 rounded-xl text-center hover:bg-gray-700/70">
+            <i data-lucide="coffee" class="mx-auto h-12 w-12 accent-color mb-4"></i>
+            <h3 class="text-xl font-semibold text-white">Java</h3>
+          </div>
+          <div class="glass-effect p-6 rounded-xl text-center hover:bg-gray-700/70">
+            <i data-lucide="package" class="mx-auto h-12 w-12 accent-color mb-4"></i>
+            <h3 class="text-xl font-semibold text-white">Python</h3>
+          </div>
+          <div class="glass-effect p-6 rounded-xl text-center hover:bg-gray-700/70">
+            <i data-lucide="database" class="mx-auto h-12 w-12 accent-color mb-4"></i>
+            <h3 class="text-xl font-semibold text-white">MySQL</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 border-t border-gray-700">
+    <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+      <p>&copy; 2024 Naman Rai. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

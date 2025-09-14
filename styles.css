@@ -1,0 +1,25 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #111827;
+  color: #E5E7EB;
+}
+.glass-effect {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.accent-color {
+  color: #38bdf8;
+}
+.btn-primary {
+  @apply bg-sky-500 text-white font-semibold py-3 px-6 rounded-lg shadow-lg transition-transform duration-300 ease-in-out;
+}
+.btn-primary:hover {
+  @apply bg-sky-600 transform -translate-y-1;
+}
+.section-heading {
+  @apply text-3xl md:text-4xl font-bold text-center mb-12;
+}
+.section-heading span {
+  color: #38bdf8;
+}
